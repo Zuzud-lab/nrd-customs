@@ -299,6 +299,17 @@ h1 {
   gap: 16px;
 }
 
+.winterServiceLink {
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
 .serviceCard {
   position: relative;
   min-height: 250px;
