@@ -310,6 +310,18 @@ h1 {
   text-underline-offset: .2em;
 }
 
+.winterServiceLinks {
+  display: grid;
+  gap: 8px;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.winterServiceLinks .winterServiceLink {
+  margin-top: 0;
+}
+
 .serviceCard {
   position: relative;
   min-height: 250px;

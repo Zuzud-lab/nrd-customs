@@ -1,0 +1,16 @@
+.winterServicePage .winterContactCard {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+}
+
+.winterServicePage .winterContactCard > .contactDetails {
+  max-width: 700px;
+}
+
+.winterServiceExample {
+  margin-top: 24px;
+}
+
+.winterServiceExample p {
+  max-width: 62ch;
+}
