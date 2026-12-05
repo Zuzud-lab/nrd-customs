@@ -144,6 +144,47 @@
   font-weight: 800;
 }
 
+.winterFaq {
+  padding-bottom: clamp(42px, 6vw, 72px);
+}
+
+.winterFaq h2 {
+  margin-bottom: 20px;
+  font-size: clamp(30px, 3.3vw, 46px);
+  line-height: 1.08;
+  letter-spacing: -.025em;
+}
+
+.winterFaq dl {
+  margin: 0;
+  border-bottom: 1px solid rgba(23, 42, 74, .18);
+}
+
+.winterFaq dl > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+  gap: 8px clamp(24px, 5vw, 64px);
+  padding-block: 18px;
+  border-top: 1px solid rgba(23, 42, 74, .18);
+}
+
+.winterFaq dt {
+  font-weight: 750;
+  line-height: 1.45;
+}
+
+.winterFaq dd {
+  margin: 0;
+  color: #515c70;
+  line-height: 1.55;
+}
+
+.winterFaq a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: .16em;
+}
+
 .winterContact {
   padding-block: 54px 74px;
 }
@@ -173,6 +214,7 @@
 @media (max-width: 760px) {
   .serviceHeroGrid,
   .winterGrid,
+  .winterFaq dl > div,
   .winterEstimate {
     grid-template-columns: 1fr;
   }
