@@ -14,3 +14,82 @@
 .winterServiceExample p {
   max-width: 62ch;
 }
+
+
+.winterCase {
+  padding-block: 0 64px;
+  scroll-margin-top: 24px;
+}
+
+.winterCaseIntro {
+  display: block;
+  max-width: 900px;
+  text-align: left;
+  margin-bottom: 24px;
+}
+
+.winterCaseGallery,
+.winterCaseDetails {
+  display: grid;
+  gap: 16px;
+}
+
+.winterCaseGallery {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.winterCaseGallery figure {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid rgba(23, 42, 74, .14);
+  border-radius: 12px;
+  background: #fffaf3;
+}
+
+.winterCaseGallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: #e8e4de;
+}
+
+.winterCaseWorkshop {
+  object-position: center 45%;
+}
+
+.winterCaseGallery figcaption {
+  display: grid;
+  gap: 2px;
+  padding: 14px 16px;
+}
+
+.winterCaseGallery figcaption span {
+  color: #435168;
+  font-size: .9rem;
+}
+
+.winterCaseDetails {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-block: 22px;
+}
+
+.winterCaseDetails p {
+  margin: 0;
+}
+
+@media (max-width: 680px) {
+  .winterCase {
+    padding-bottom: 42px;
+  }
+
+  .winterCaseGallery,
+  .winterCaseDetails {
+    grid-template-columns: 1fr;
+  }
+}
+
+.winterCaseIntro p {
+  margin-top: 10px;
+}
